@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand-dark: #092E24;
+  --color-brand: #0B3B2E;
+  --color-brand-light: #E6F0EB;
+  --color-brand-gold: #C8A96A;
+  --color-brand-text: #1A1A1A;
+  --color-brand-muted: #666666;
+
+  /* Fonts */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+body {
+  @apply antialiased text-gray-900 bg-[#F9F9F8];
+}
